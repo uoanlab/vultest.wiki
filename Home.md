@@ -43,7 +43,13 @@ bundle install --path vendor/bundle
 ruby console.rb
 ~~~
 
-
-
 ### Commands
-- test
+- test <br>
+Create vulnerabile environment for preparing test <br>
+テストを行う環境を作成する
+~~~
+Prepare testing of CVE-2014-6271
+vultest > test CVE-2014-6271
+~~~  
+
+- 
