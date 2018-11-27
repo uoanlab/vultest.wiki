@@ -6,5 +6,7 @@
 - ruby   (version 2.5.3)
 - gem    (version 2.7.6)
 - bundle (version 1.17.1)
+## Attack tool
+- Metasploit
 ## Repsitory 
 - vultest-db (https://github.com/uoanlab/vultest-db.git)
