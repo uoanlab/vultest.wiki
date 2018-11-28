@@ -17,9 +17,9 @@
 - bundle 
   - version:         1.17.1
   - Install command
-~~~
-gem install bundler
-~~~
+     ~~~
+     gem install bundler
+     ~~~
 ## Attack tool
 - Metasploit
   - URL: https://github.com/rapid7/metasploit-framework
