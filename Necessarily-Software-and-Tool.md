@@ -12,14 +12,46 @@
 ## Software about Computer Language
 - ruby   
   - version: 2.5.3
+　　　　- 
 - gem    
   - version: 2.7.6
-- bundle 
+- bundler 
   - version:         1.17.1
-  - Install command
-     ~~~
-     gem install bundler
-     ~~~
+### Installation Procedure
+
+Installation with source code<br>
+The following methods are that we install ruby with an environment　of a local user.<br>
+Reference is https://qiita.com/HayneRyo/items/d493a2b3cec2322f167c . <br>
+1. Install rbenv and ruby-build
+~~~
+$ git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
+$ git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+~~~
+
+2. Set PATH<br>
+Write the following with configure file (.bashrc, .zshrc, .profile).
+~~~
+export PATH=HOME/.rbenv/bin:$PATH
+eval "$(rbenv init -)"
+~~~
+
+3. Install ruby and gem<br>
+Install ruby which is version of 2.5.3. <br>
+If we installed ruby, we can use gem. <br>
+~~~
+$ rbenv install 2.5.3
+~~~
+
+4. A set version of ruby
+~~~
+$ rbenv global 2.5.3
+~~~
+
+5. Install Bundler
+~~~
+$ gem install bundler
+~~~ 
+
 ## Attack tool
 - Metasploit
   - URL: https://github.com/rapid7/metasploit-framework
