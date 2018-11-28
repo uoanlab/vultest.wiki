@@ -11,7 +11,7 @@ cd vultest-tool
 git clone --depth 1 https://github.com/uoanlab/vultest-db.git
 cd vultest-db
 bundle install --path vendor/bundle
-ruby startup.rb
+ruby setup.rb
 ~~~
 
 ## Install vultest
