@@ -19,7 +19,7 @@
   - version:         1.17.1
 ### Installation Procedure
 
-Installation with source code<br>
+*Installation with source code*<br>
 The following methods are that we install ruby with an environment of a local user.<br>
 Reference is https://qiita.com/HayneRyo/items/d493a2b3cec2322f167c . <br>
 1. Install rbenv and ruby-build
