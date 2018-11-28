@@ -3,7 +3,7 @@
 - VirtualBox (version 5.2.22)
   - version: 5.2.22
   - URL:     https://www.virtualbox.org/wiki/Downloads
--  VirtualBox Extension Pack
+- VirtualBox Extension Pack
   - version: 5.2.22
   - URL:     https://download.virtualbox.org/virtualbox/5.2.22/Oracle_VM_VirtualBox_Extension_Pack-5.2.22.vbox-extpack
 - Vagrant 
