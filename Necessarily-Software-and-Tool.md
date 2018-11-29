@@ -52,6 +52,10 @@ $ rbenv global 2.5.3
 $ gem install bundler
 ~~~ 
 
+## Software
+- wget
+- unzip
+
 ## Attack tool
 - Metasploit
   - URL: https://github.com/rapid7/metasploit-framework
