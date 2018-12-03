@@ -16,7 +16,7 @@
 - gem    
   - version: 2.7.6
 - bundler 
-  - version:         1.17.1
+  - version: 1.17.1
 ### Installation Procedure
 
 **Installation with source code**<br>
