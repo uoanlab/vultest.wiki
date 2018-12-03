@@ -12,7 +12,6 @@
 ## Software about Computer Language
 - ruby   
   - version: 2.5.3
-　　　　- 
 - gem    
   - version: 2.7.6
 - bundler 
