@@ -1,15 +1,6 @@
 ## Startup vultest
-~~~
-$ cd vultest
-$ ruby console.rb
- __  __     __  __      __         ______    ____       ____        ______
-/\ \/\ \   /\ \/\ \    /\ \       /\__  _\  /\  _`\    /\  _`\     /\__  _\
-\ \ \ \ \  \ \ \ \ \   \ \ \      \/_/\ \/  \ \ \_\_\  \ \,\_\_\   \/_/\ \/
- \ \ \ \ \  \ \ \ \ \   \ \ \  __    \ \ \   \ \  _\_   \/_\__ \      \ \ \
-  \ \ \_/ \  \ \ \_\ \   \ \ \_\ \    \ \ \   \ \ \_\ \   /\ \_\ \     \ \ \
-   \ `\___/   \ \_____\   \ \____/     \ \_\   \ \____/   \ `\____\     \ \_\
-    `\/__/     \/_____/    \/___/       \/_/    \/___/     \/_____/      \/_/
+<img width="726" alt="startup" src="https://user-images.githubusercontent.com/19908215/49854870-e2186380-fe2e-11e8-848d-caaed2147ff7.png">
 
-
-vultest > 
-~~~~
+## Execute test of vulnerability
+Example CVE-2014-6271
+<img width="824" alt="test" src="https://user-images.githubusercontent.com/19908215/49855169-b8137100-fe2f-11e8-8723-70fa93327ea6.png">
