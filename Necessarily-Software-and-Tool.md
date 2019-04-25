@@ -1,11 +1,11 @@
 
 ## Virtual Machine Tool
-- VirtualBox (version 5.2.22)
-  - version: 5.2.22
+- VirtualBox 
+  - version: 6.0.6
   - URL:     https://www.virtualbox.org/wiki/Downloads
 - VirtualBox Extension Pack
-  - version: 5.2.22
-  - URL:     https://download.virtualbox.org/virtualbox/5.2.22/Oracle_VM_VirtualBox_Extension_Pack-5.2.22.vbox-extpack
+  - version: 6.0.6
+  - URL:     https://download.virtualbox.org/virtualbox/6.0.6/Oracle_VM_VirtualBox_Extension_Pack-6.0.6.vbox-extpack
 - Vagrant 
   - version: 2.2.4
   - URL:     https://www.vagrantup.com/
