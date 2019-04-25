@@ -11,11 +11,11 @@
   - URL:     https://www.vagrantup.com/
 ## Software about Computer Language
 - ruby   
-  - version: 2.5.3
+  - version: 2.6.2
 - gem    
-  - version: 2.7.6
+  - version: 3.0.3
 - bundler 
-  - version: 1.17.1
+  - version: 1.17.2
 ### Installation Procedure
 
 **Installation with source code**<br>
@@ -35,15 +35,15 @@ eval "$(rbenv init -)"
 ~~~
 
 3. Install ruby and gem<br>
-Install ruby which is version of 2.5.3. <br>
+Install ruby which is version of 2.6.2. <br>
 If we installed ruby, we can use gem. <br>
 ~~~
-$ rbenv install 2.5.3
+$ rbenv install 2.6.2
 ~~~
 
 4. A set version of ruby
 ~~~
-$ rbenv global 2.5.3
+$ rbenv global 2.6.2
 ~~~
 
 5. Install Bundler
