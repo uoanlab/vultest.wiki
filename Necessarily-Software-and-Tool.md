@@ -7,7 +7,7 @@
   - version: 5.2.22
   - URL:     https://download.virtualbox.org/virtualbox/5.2.22/Oracle_VM_VirtualBox_Extension_Pack-5.2.22.vbox-extpack
 - Vagrant 
-  - version: 2.1.2
+  - version: 2.2.4
   - URL:     https://www.vagrantup.com/
 ## Software about Computer Language
 - ruby   
