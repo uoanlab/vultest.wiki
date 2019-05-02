@@ -2,6 +2,10 @@
 <img width="726" alt="startup" src="https://user-images.githubusercontent.com/19908215/49854870-e2186380-fe2e-11e8-848d-caaed2147ff7.png">
 
 ## Execute test of vulnerability by option
+### Local attack
+#### Example CVE-2014-1318
+
+### Remote attack
 
 ## Execute test of vulnerability by command line tool
 ### Remote attack<br>
