@@ -17,13 +17,8 @@ I make attack machine with IP address is 192.168.57.77<br>
 ![スクリーンショット 2019-05-02 15 50 36](https://user-images.githubusercontent.com/19908215/57059849-144d3380-6cf2-11e9-8331-b74ca161a9c6.png)
 
 ### Local attack<br>
-#### Example CVE-2016-4557
-
-##### vultest
-<img width="1045" alt="local_vultest" src="https://user-images.githubusercontent.com/19908215/49858311-eb59fe00-fe37-11e8-9e02-b1a910f22996.png">
-
-##### vulnerable environment
-<img width="845" alt="vulenv" src="https://user-images.githubusercontent.com/19908215/49858425-37a53e00-fe38-11e8-9584-14102395dcf1.png">
+#### Example CVE-2015-1328
+![スクリーンショット 2019-05-02 16 10 07](https://user-images.githubusercontent.com/19908215/57060539-cc7bdb80-6cf4-11e9-8fff-0d449483f115.png)
 
 ## Execute a vulnerable environment
 It executes after test of vulnerability
