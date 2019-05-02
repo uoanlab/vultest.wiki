@@ -1,9 +1,10 @@
 ## Startup vultest
 <img width="726" alt="startup" src="https://user-images.githubusercontent.com/19908215/49854870-e2186380-fe2e-11e8-848d-caaed2147ff7.png">
 
+
 ## Execute test of vulnerability
 ### Remote attack<br>
-We have to start up attack machine. It can have Metasploit. I recommend using Kali Linux by attack machine.<br>
+We have to start up the attack machine. It can have Metasploit. I recommend using Kali Linux by attack machine.<br>
 #### Example CVE-2014-6271
 I make attack machine with IP address is 192.168.57.77<br>
  
