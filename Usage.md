@@ -4,7 +4,8 @@
 ## Execute test of vulnerability by option
 ### Local attack
 #### Example CVE-2014-1318
-![Uploading スクリーンショット 2019-05-02 15.12.16.png…]()
+![スクリーンショット 2019-05-02 15 12 16](https://user-images.githubusercontent.com/19908215/57058844-02b55d00-6ced-11e9-9171-1de74e967da5.png)
+
 ### Remote attack
 
 ## Execute test of vulnerability by command line tool
