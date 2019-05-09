@@ -7,5 +7,5 @@ Setting an attack machine
 ## --dir directory_name
 Setting directory for vulnerable environment  
 
-## -destroy yes
+## --destroy yes
 Destroy a vulnerable environment 
