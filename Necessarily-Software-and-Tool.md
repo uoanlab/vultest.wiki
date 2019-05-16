@@ -9,7 +9,7 @@
 - Vagrant 
   - version: 2.2.4
   - URL:     https://www.vagrantup.com/
-## Software about Computer Language
+## Computer Language
 - ruby   
   - version: 2.6.2
 - gem    
@@ -51,7 +51,7 @@ $ rbenv global 2.6.2
 $ gem install bundler
 ~~~ 
 
-## Software
+## Other Software
 - wget
 - unzip
 
