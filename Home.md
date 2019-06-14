@@ -17,7 +17,7 @@ without harmful effects by creating their replica.
 
 
 ## User guide
-* [[Usage | Usage]]
+* [[Using vultest]]  | deprecated: [[Usage | Usage]]
 * [[vultest commands | vultest commands]]
 
 ## Infomation
