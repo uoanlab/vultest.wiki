@@ -1,0 +1,33 @@
+There are two modes to execute: batch and interactive.
+
+## Batch execution
+
+### Local attack, CVE-2014-1318 as an example
+![Local attack, CVE-2014-1318](https://user-images.githubusercontent.com/19908215/57858733-8bbfae80-782c-11e9-8986-e964c20b6958.png)
+
+### Remote attack, CVE-2017-11467 as an example
+![Remote attack, CVE-2017-11467](https://user-images.githubusercontent.com/19908215/57859279-9a5a9580-782d-11e9-9d4a-374c1f5b4713.png)
+
+
+## Interactive execution
+
+## Launch vultest
+<img width="726" alt="launch" src="https://user-images.githubusercontent.com/19908215/49854870-e2186380-fe2e-11e8-848d-caaed2147ff7.png">
+
+
+### Remote attack, CVE-2015-3224 as an example
+Before the test, you need to start a host to carry out an attack.
+Currently, only Metasploit is supported as an attack tool.
+We recommend Kali Linux, as a virtual machine if desired.
+
+Let's say IP address of the attack host is 192.168.57.77.
+
+![Remote attack CVE-2015-3224](https://user-images.githubusercontent.com/19908215/57059849-144d3380-6cf2-11e9-8331-b74ca161a9c6.png)
+
+
+### Local attack, CVE-2015-1328 as an example
+![Local attack, CVE-2015-1328](https://user-images.githubusercontent.com/19908215/57060539-cc7bdb80-6cf4-11e9-8fff-0d449483f115.png)
+
+
+## Report the test
+![Report CVE-2015-3224](https://user-images.githubusercontent.com/19908215/57860565-0a6a1b00-7830-11e9-8e11-9c1e79fc4cef.png)
