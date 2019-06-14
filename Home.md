@@ -13,7 +13,7 @@ without harmful effects by creating their replica.
 
 ## Getting started
 * [[System requirements]]  | deprecated: [[Necessarily Software and Tool|Necessarily Software and Tool]]
-* [[Installation]]  | deprecated: [[Instllation | Instllation]]
+* [[Installation]]
 
 
 ## User guide
