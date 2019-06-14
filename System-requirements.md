@@ -10,6 +10,7 @@ Note: the versions listed are just tested and not limited to.
 
 
 ## Ruby
+See also "Ruby installation guide" section below.
 - [Ruby](https://www.ruby-lang.org/downloads/)
   - version: 2.6.2
 - [RubyGems](https://rubygems.org/pages/download)
@@ -30,6 +31,8 @@ Note: the versions listed are just tested and not limited to.
 - wget
 - unzip
 
+
+***
 
 ## Ruby installation guide
 To install Ruby environment for local user, follow the following steps.
@@ -66,4 +69,3 @@ $ gem install bundler
 
 ### See also:
 - https://qiita.com/HayneRyo/items/d493a2b3cec2322f167c (Japanese)
-
