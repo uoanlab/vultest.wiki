@@ -4,7 +4,7 @@ Note: the versions listed are just tested and not limited to.
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
   - version: 6.0.6
 - [VirtualBox Extension Pack](https://www.virtualbox.org/wiki/Downloads)
-  - version: [6.0.6]
+  - version: 6.0.6
 - [Vagrant](https://www.vagrantup.com/)
   - version: 2.2.4
 
