@@ -18,8 +18,5 @@ without harmful effects by creating their replica.
 
 ## User guide
 * [[Using vultest]]
-* [[Command reference]]  | deprecated: [[vultest commands | vultest commands]]
+* [[Command reference]]
 
-
-## Infomation
-* [[About vulnerable environment | About vulnerable environment]]
