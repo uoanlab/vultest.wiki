@@ -1,5 +1,12 @@
 There are two modes to execute: batch and interactive.
 
+
+## Default Host configuration for vulnerable environments
+* username: vagrant
+* password: vagrant
+* IP address: 192.168.33.10
+
+
 ## Batch execution
 
 ### Local attack, CVE-2014-1318 as an example
