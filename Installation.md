@@ -1,4 +1,4 @@
-## Install vultest-db, a configuration metadata database.
+## Install vultest-db, a configuration database.
 ~~~
 $ mkdir vultest-tool
 $ cd vultest-tool
