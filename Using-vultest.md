@@ -32,8 +32,5 @@ Let's say IP address of the attack host is 192.168.57.77.
 ![Local attack, CVE-2015-1328](https://user-images.githubusercontent.com/19908215/57060539-cc7bdb80-6cf4-11e9-8fff-0d449483f115.png)
 
 
-
-***
-
 ## Report the test
 ![Report CVE-2015-3224](https://user-images.githubusercontent.com/19908215/57860565-0a6a1b00-7830-11e9-8e11-9c1e79fc4cef.png)
