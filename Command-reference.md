@@ -1,4 +1,4 @@
-In interactive mode, started with the command "ruby console.rb",
+In interactive mode, started with the command "ruby vultest.rb",
 the system displays an initial message and 
 then a prompt indicating it is ready to accept commands.
 
