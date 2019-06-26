@@ -11,6 +11,9 @@ In addition, it helps system administrators to check the security of their worki
 without harmful effects by creating their replica.
 
 
+![System architecture](https://user-images.githubusercontent.com/6397935/60150461-d06b3c00-9813-11e9-85e8-d837dc2c0c22.png)
+
+
 ## Getting started
 * [[System requirements]]
 * [[Installation]]
