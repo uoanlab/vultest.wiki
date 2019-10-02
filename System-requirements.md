@@ -52,14 +52,14 @@ PATH environment variable should be set in shell configure file for later use
 (.bashrc, .zshrc, .profile).
 
 3. Install Ruby and gem.
-Install the specific version, say 2.6.2.
+Install the specific version, say 2.6.3.
 ~~~
-$ rbenv install 2.6.2
+$ rbenv install 2.6.3
 ~~~
 
 4. Set the version of Ruby.
 ~~~
-$ rbenv global 2.6.2
+$ rbenv global 2.6.3
 ~~~
 
 5. Install Bundler.
