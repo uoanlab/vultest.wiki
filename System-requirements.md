@@ -12,7 +12,7 @@ Note: the versions listed are just tested and not limited to.
 ## Ruby
 See also "Ruby installation guide" section below.
 - [Ruby](https://www.ruby-lang.org/downloads/)
-  - version: 2.6.2
+  - version: 2.6.3
 - [RubyGems](https://rubygems.org/pages/download)
   - version: 3.0.3
 - [Bundler](https://rubygems.org/gems/bundler)
