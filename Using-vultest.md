@@ -4,7 +4,7 @@ There are two modes to execute: batch and interactive.
 ## Default Host configuration for vulnerable environments
 * username: vagrant
 * password: vagrant
-* IP address: 192.168.33.10
+* IP address: 192.168.177.177
 
 
 ## Batch execution
