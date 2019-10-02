@@ -33,11 +33,23 @@ vultest > set TESTDIR ../test_dir
 ~~~
 
 ### ATTACKER variable
+#### ATTACKHOST variable
 The IP address or the hostname of the host to carry out the attack.
 ~~~
-CVE-2014-6271> set ATTACKER 192.168.33.10
+CVE-2014-6271> set ATTACKHOST 192.168.33.10
 ~~~
 
+#### ATTACKUSER variable
+The user of the attack machine. The default is root
+~~~
+CVE-2014-6271> set ATTACKUSER attacker
+~~~
+
+#### ATTACKPASSWD variable
+The password of the login user of the attack machine. The default is toor.
+~~~
+CVE-2014-6271> set ATTACKPASSWD attacker
+~~~
 
 ## exploit
 Carry out the attack against the vulnerable environment.
@@ -47,11 +59,10 @@ CVE-2014-6271> exploit
 
 
 ## report
-Generate an report which describes the environment and the result.
+Generate a report which describes the environment and the result.
 ~~~
 CVE-2014-6271 > report
 ~~~
-
 
 ## destroy
 Destroy the vulnerable environment.
