@@ -23,7 +23,6 @@ vultest> exit
 ~~~ 
 
 
-----
 ## set
 Set a value into an environment variable.
 
