@@ -23,8 +23,32 @@ vultest> exit
 ~~~ 
 
 
+----
 ## set
 Set a value into an environment variable.
+
+### Variables
+* TESTDIR: The path of the directory in which the configuration files are located.
+~~~
+vultest > set TESTDIR ../test_dir
+~~~
+
+* ATTACKHOST: The IP address or the hostname of the host to carry out the attack.
+~~~
+CVE-2014-6271> set ATTACKHOST 192.168.33.10
+~~~
+
+* ATTACKUSER: The user of the attack machine. The default is root
+~~~
+CVE-2014-6271> set ATTACKUSER attacker
+~~~
+
+* ATTACKPASSWD: The password of the login user of the attack machine. The default is toor.
+~~~
+CVE-2014-6271> set ATTACKPASSWD attacker
+~~~
+
+----
 
 ### TESTDIR variable
 The path of the directory in which the configuration files are located.
@@ -49,6 +73,8 @@ The password of the login user of the attack machine. The default is toor.
 ~~~
 CVE-2014-6271> set ATTACKPASSWD attacker
 ~~~
+
+----
 
 ## exploit
 Carry out the attack against the vulnerable environment.
