@@ -27,11 +27,6 @@ See also "Ruby installation guide" section below.
 - [vultest-db](https://github.com/uoanlab/vultest-db)
 
 
-## Others
-- wget
-- unzip
-
-
 ***
 
 ## Ruby installation guide
