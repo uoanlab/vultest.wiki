@@ -24,14 +24,14 @@ There are two modes to execute: batch and interactive.
 ## Launch vultest
 <img width="560" alt="スクリーンショット 2019-11-22 14 10 44" src="https://user-images.githubusercontent.com/19908215/69399568-f4369d80-0d31-11ea-9d19-092078296c00.png">
 
-### Remote attack, CVE-2015-3224 as an example
+### Remote attack, CVE-2014-6271 as an example
 Before the test, you need to start a host to carry out an attack.
 Currently, only Metasploit is supported as an attack tool.
 We recommend Kali Linux, as a virtual machine if desired.
 
 Let's say IP address of the attack host is 192.168.57.77.
 
-![Remote attack CVE-2015-3224](https://user-images.githubusercontent.com/19908215/57059849-144d3380-6cf2-11e9-8331-b74ca161a9c6.png)
+![Remote attack CVE-2014-6271](https://user-images.githubusercontent.com/19908215/69400143-0addf400-0d34-11ea-8143-547cc27ba742.png)
 
 
 ### Local attack, CVE-2015-1328 as an example
