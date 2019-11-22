@@ -39,4 +39,4 @@ Let's say IP address of the attack host is 192.168.57.77.
 
 
 ## Report the test
-![Report CVE-2015-3224](https://user-images.githubusercontent.com/19908215/57860565-0a6a1b00-7830-11e9-8e11-9c1e79fc4cef.png)
+![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/69400545-6bb9fc00-0d35-11ea-824c-1d4d81c62338.png)
