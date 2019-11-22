@@ -34,8 +34,8 @@ Let's say IP address of the attack host is 192.168.57.77.
 ![Remote attack CVE-2014-6271](https://user-images.githubusercontent.com/19908215/69400143-0addf400-0d34-11ea-8143-547cc27ba742.png)
 
 
-### Local attack, CVE-2015-1328 as an example
-![Local attack, CVE-2015-1328](https://user-images.githubusercontent.com/19908215/57060539-cc7bdb80-6cf4-11e9-8fff-0d449483f115.png)
+### Local attack, CVE-2015-1318 as an example
+![Local attack, CVE-2015-1318](https://user-images.githubusercontent.com/19908215/69403199-534ddf80-0d3d-11ea-9219-c3cc2382eb5a.png)
 
 
 ## Report the test
