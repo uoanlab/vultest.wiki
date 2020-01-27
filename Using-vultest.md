@@ -10,7 +10,7 @@ There are two modes to execute: batch and interactive.
 ## Batch execution
 
 ### Local attack, CVE-2014-1318 as an example
-![Local attack, CVE-2014-1318](https://user-images.githubusercontent.com/19908215/69398304-111ca200-0d2d-11ea-87ec-3a5f8dc0c8a8.png)
+![Local attack, CVE-2014-1318](https://user-images.githubusercontent.com/19908215/73158819-55ab2c00-4128-11ea-8cd5-3f386a38ff77.png)
 
 ### Remote attack, CVE-2019-0708 as an example
 ![Remote attack, CVE-2019-0708](https://user-images.githubusercontent.com/19908215/69399342-31e6f680-0d31-11ea-9364-f10041cd5ba8.png)
