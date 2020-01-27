@@ -36,7 +36,7 @@ Let's say IP address of the attack host is 192.168.57.77.
 
 
 ### Local attack, CVE-2015-1318 as an example
-![Local attack, CVE-2015-1318](https://user-images.githubusercontent.com/19908215/69403199-534ddf80-0d3d-11ea-9219-c3cc2382eb5a.png)
+![Local attack, CVE-2015-1318](https://user-images.githubusercontent.com/19908215/73163353-2b12a080-4133-11ea-8a69-3b7540f96523.png)
 
 
 ## Report the test
