@@ -32,7 +32,7 @@ We recommend Kali Linux, as a virtual machine if desired.
 
 Let's say IP address of the attack host is 192.168.57.77.
 
-![Remote attack CVE-2014-6271](https://user-images.githubusercontent.com/19908215/69400143-0addf400-0d34-11ea-8143-547cc27ba742.png)
+![Remote attack CVE-2014-6271](https://user-images.githubusercontent.com/19908215/73162460-2ea52800-4131-11ea-9cfc-a9157f561aab.png)
 
 
 ### Local attack, CVE-2015-1318 as an example
@@ -40,4 +40,4 @@ Let's say IP address of the attack host is 192.168.57.77.
 
 
 ## Report the test
-![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/69400545-6bb9fc00-0d35-11ea-824c-1d4d81c62338.png)
+![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/73162556-5f855d00-4131-11ea-9442-7b018321d7cf.png)
