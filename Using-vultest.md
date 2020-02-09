@@ -20,8 +20,7 @@ There are two modes to execute: batch and interactive.
 ## Interactive execution
 
 ## Launch vultest
-<img width="560" alt="スクリーンショット 2019-11-22 14 10 44" src="https://user-images.githubusercontent.com/19908215/73161701-80e54980-412f-11ea-802a-eeb7b8c9596b.png">
-
+<img width="560" alt="スクリーンショット 2019-11-22 14 10 44" src="https://user-images.githubusercontent.com/19908215/74097753-4ded7d80-4b53-11ea-9253-6d7a591f2b3b.png">
 
 ### Remote attack, CVE-2014-6271 as an example
 Before the test, you need to start a host to carry out an attack.
