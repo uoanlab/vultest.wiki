@@ -37,4 +37,4 @@ Let's say IP address of the attack host is 192.168.57.77.
 
 
 ## Report the test
-![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/73162556-5f855d00-4131-11ea-9442-7b018321d7cf.png)
+![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/74098055-e20d1400-4b56-11ea-8b7d-0614185d5b07.png)
