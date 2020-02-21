@@ -12,7 +12,7 @@ Note: the versions listed are just tested and not limited to.
 ## Ruby
 See also "Ruby installation guide" section below.
 - [Ruby](https://www.ruby-lang.org/downloads/)
-  - version: 2.7.0
+  - version: 2.6.5
 - [RubyGems](https://rubygems.org/pages/download)
   - version: 3.0.6
 - [Bundler](https://rubygems.org/gems/bundler)
@@ -47,14 +47,14 @@ PATH environment variable should be set in shell configure file for later use
 (.bashrc, .zshrc, .profile).
 
 3. Install Ruby and gem.
-Install the specific version, say 2.7.0.
+Install the specific version, say 2.6.5.
 ~~~
-$ rbenv install 2.7.0
+$ rbenv install 2.6.5
 ~~~
 
 4. Set the version of Ruby.
 ~~~
-$ rbenv global 2.7.0
+$ rbenv global 2.6.5
 ~~~
 
 5. Install Bundler.
