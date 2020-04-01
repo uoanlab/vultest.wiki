@@ -415,7 +415,7 @@ We recommend Kali Linux, as a virtual machine if desired.
 Let's say IP address of the attack host is 192.168.57.77.
 
 ```
-❯ ./vultest                                                                                                                                          7.3m  水  4/ 1 19:47:19 2020
+❯ ./vultest                                                                                                                                          
  __  __     __  __      __         ______    ____       ____        ______
 /\ \/\ \   /\ \/\ \    /\ \       /\__  _\  /\  _`\    /\  _`\     /\__  _\
 \ \ \ \ \  \ \ \ \ \   \ \ \      \/_/\ \/  \ \ \_\_\  \ \,\_\_\   \/_/\ \/
@@ -496,7 +496,7 @@ meterpreter > exit
 
 ### Local attack, CVE-2015-1318 as an example
 ```
-❯ ./vultest                                                                                                                                                 水  4/ 1 19:58:51 2020
+❯ ./vultest                                                                                                                                                 
  __  __     __  __      __         ______    ____       ____        ______
 /\ \/\ \   /\ \/\ \    /\ \       /\__  _\  /\  _`\    /\  _`\     /\__  _\
 \ \ \ \ \  \ \ \ \ \   \ \ \      \/_/\ \/  \ \ \_\_\  \ \,\_\_\   \/_/\ \/
