@@ -499,4 +499,100 @@ meterpreter > exit
 
 
 ## Report the test
-![Report CVE-2014-6271](https://user-images.githubusercontent.com/19908215/74098055-e20d1400-4b56-11ea-8b7d-0614185d5b07.png)
+```
+CVE-2014-6271 > report
+Vultest Report
+
+  Target Host
+
+    Vulnerable Software
+    ● bash : 4.3.20
+
+    Operating System
+    ● Name: centos
+    ● Version: 6.5
+    ● Kernel Version: 2.6.32-431.el6.x86_64
+
+    Related Software
+    ● gcc : 4.4.7-23.el6
+    ● make : 3.81-23.el6
+    ● pcre : 7.8-6.el6
+    ● wget : 1.12-10.el6
+    ● apache-httpd : 2.2.15
+
+    IP Infomation
+
+      Interface: lo
+      ● IPv4: 127.0.0.1/8
+      ● IPv6: ::1/128
+
+      Interface: eth0
+      ● IPv4: 10.0.2.15/24
+      ● IPv6: fe80::a00:27ff:fe10:fee8/64
+
+      Interface: eth1
+      ● IPv4: 192.168.177.177/24
+      ● IPv6: fe80::a00:27ff:fea1:ea48/64
+
+    Port
+    ● 68/udp(bootpc)
+    ● 80/tcp(http)
+    ● 22/tcp(ssh)
+    ● 25/tcp(smtp)
+
+    Services
+    ● auditd
+    ● crond
+    ● master
+    ● rsyslogd
+    ● openssh-daemon
+
+  Attack Method
+
+      Module Name : exploit/multi/http/apache_mod_cgi_bash_env_exec
+      ● RHOST : 192.168.177.177
+      ● TARGETURI : http://192.168.177.177/cgi-bin/test.cgi
+      ● PAYLOAD : linux/x86/meterpreter/reverse_tcp
+
+  Vulnerability
+
+    CVE Description
+    ┃  GNU Bash through 4.3 processes trailing strings after function definitions in the values of environment
+    ┃  variables, which allows remote attackers to execute arbitrary code via a crafted environment, as demonstrated
+    ┃  by vectors involving the ForceCommand feature in OpenSSH sshd, the mod_cgi and mod_cgid modules in the
+    ┃  Apache HTTP Server, scripts executed by unspecified DHCP clients, and other situations in which setting
+    ┃  the environment occurs across a privilege boundary from Bash execution, aka
+    ┃  “ShellShock.” NOTE: the original
+    ┃  fix for this issue was incorrect; CVE-2014-7169 has been assigned to cover the vulnerability that is
+    ┃  still present after the incorrect fix.
+
+    Affect Software Version (CPE)
+    ● cpe:2.3:a:gnu:bash:1.14.0:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.1:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.2:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.3:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.4:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.5:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.6:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:1.14.7:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.0:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.01:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.01.1:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.02:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.02.1:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.03:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.04:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.05:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.05:a:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:2.05:b:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:3.0:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:3.0.16:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:3.1:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:3.2:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:3.2.48:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:4.0:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:4.0:rc1:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:4.1:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:4.2:*:*:*:*:*:*:*
+    ● cpe:2.3:a:gnu:bash:4.3:*:*:*:*:*:*:*
+```
