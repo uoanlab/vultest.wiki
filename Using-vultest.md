@@ -393,7 +393,19 @@ Vultest Report
 ## Interactive execution
 
 ## Launch vultest
-<img width="560" alt="スクリーンショット 2019-11-22 14 10 44" src="https://user-images.githubusercontent.com/19908215/74097769-8beaa180-4b53-11ea-8d0f-d1f3de13a3c7.png">
+```
+❯ ./vultest                                                                                                                                                 
+ __  __     __  __      __         ______    ____       ____        ______
+/\ \/\ \   /\ \/\ \    /\ \       /\__  _\  /\  _`\    /\  _`\     /\__  _\
+\ \ \ \ \  \ \ \ \ \   \ \ \      \/_/\ \/  \ \ \_\_\  \ \,\_\_\   \/_/\ \/
+ \ \ \ \ \  \ \ \ \ \   \ \ \  __    \ \ \   \ \  _\_   \/_\__ \      \ \ \
+  \ \ \_/ \  \ \ \_\ \   \ \ \_\ \    \ \ \   \ \ \_\ \   /\ \_\ \     \ \ \
+   \ `\___/   \ \_____\   \ \____/     \ \_\   \ \____/   \ `\____\     \ \_\
+    `\/__/     \/_____/    \/___/       \/_/    \/___/     \/_____/      \/_/
+
+
+vultest >
+```
 
 ### Remote attack, CVE-2014-6271 as an example
 Before the test, you need to start a host to carry out an attack.
