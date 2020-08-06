@@ -175,7 +175,7 @@ Please select the environment you want to delete vulenv
 [+] Destroy the environment
 ```
 
-### Remote attack, CVE-2014-6271 as an example(Attack Method: Metasploit
+### Remote attack, CVE-2014-6271 as an example(Attack Method: Metasploit)
 ```
 ❯ ./vultest --cve CVE-2014-6271 --dir $HOME/VultestEnv --attack_dir $HOME/VultestAttack --destroy yes
  __  __     __  __      __         ______    ____       ____        ______
