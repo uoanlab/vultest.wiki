@@ -32,6 +32,11 @@ Set a value into an environment variable.
 vultest > set TESTDIR ../test_dir
 ~~~
 
+* ATTACKDIR: The path of the directory in which the configuration files of attack machine are located.
+~~~
+vultest > set ATTACKDIR ../attack_dir
+~~~
+
 * ATTACKHOST: The IP address or the hostname of the host to carry out the attack.
 ~~~
 CVE-2014-6271> set ATTACKHOST 192.168.33.10
