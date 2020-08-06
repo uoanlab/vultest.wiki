@@ -10,6 +10,9 @@ Setting a user of attack machine
 ## --attack_passwd attack_machine_user_password
 Setting a password of login user of the attack machine
 
+## --attack_dir directory_name
+Setting directory for attack environment  
+
 ## --dir directory_name
 Setting directory for vulnerable environment  
 
