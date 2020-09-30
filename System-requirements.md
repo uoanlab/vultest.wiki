@@ -14,9 +14,9 @@ See also "Ruby installation guide" section below.
 - [Ruby](https://www.ruby-lang.org/downloads/)
   - version: 2.6.6
 - [RubyGems](https://rubygems.org/pages/download)
-  - version: 3.0.6
+  - version: 3.0.3
 - [Bundler](https://rubygems.org/gems/bundler)
-  - version: 1.17.3
+  - version: 1.17.2
 
 
 ## Attack
