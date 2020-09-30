@@ -4,9 +4,9 @@ Note: the versions listed are just tested and not limited to.
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
   - version: 6.1.14
 - [VirtualBox Extension Pack](https://www.virtualbox.org/wiki/Downloads)
-  - version: 6.0.14
+  - version: 6.1.14
 - [Vagrant](https://www.vagrantup.com/)
-  - version: 2.2.6
+  - version: 2.2.10
 
 
 ## Ruby
