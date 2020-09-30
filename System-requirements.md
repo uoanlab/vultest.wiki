@@ -2,7 +2,7 @@ Note: the versions listed are just tested and not limited to.
 
 ## Virtualization
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
-  - version: 6.0.14
+  - version: 6.1.14
 - [VirtualBox Extension Pack](https://www.virtualbox.org/wiki/Downloads)
   - version: 6.0.14
 - [Vagrant](https://www.vagrantup.com/)
